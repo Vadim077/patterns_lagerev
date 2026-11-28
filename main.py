@@ -1,17 +1,24 @@
 import flask
 import connexion
+import sys
 
+from src.core.event_type import event_type
 from src.core.exception import arguments_exception
+from src.core.log_subsystem import log_subsystem
 from src.dtos.filter_dto import filter_dto
+from src.dtos.log_type_enum import log_type_enum
 from src.dtos.report_type_enum import report_type_enum
 from src.logic.convert_factory import convert_factory
 from src.logic.entity_service import entity_service
+from src.logic.log_observer import log_observer
+from src.logic.observer import observer
 from src.logic.prototype import prototype
 from src.logic.report_factory import report_factory
 from src.logic.report_format_service import report_format_service
 from src.logic.settings_manager import settings_manager
 from src.logic.storage_manager import storage_manager
 from src.logic.turnover_service import turnover_service
+from src.models.log_model import log_model
 
 
 settings_mgr = settings_manager()
@@ -35,6 +42,27 @@ try:
     api.app.json.ensure_ascii = False
 except AttributeError:
     api.app.config["JSON_AS_ASCII"] = False
+
+if "pytest" not in sys.modules:
+    main_logger = log_observer()
+    observer.add(main_logger)
+
+
+@api.app.after_request
+def log_incoming_request(response):
+    if flask.request.path.startswith("/api"):
+        status = response.status_code
+        lvl = log_type_enum.ERROR if status >= 400 else (log_type_enum.DEBUG if flask.request.method == "GET" else log_type_enum.INFO)
+        observer.create(
+            event_type.api_request(),
+            log_model(
+                subsystem=log_subsystem.WEB,
+                level=lvl,
+                event=event_type.api_request(),
+                message=f"{flask.request.method} {flask.request.path} -> {status}",
+            ),
+        )
+    return response
 
 
 def _error(message: str, status: int):
