@@ -118,6 +118,21 @@ class recipe_model(abstract_model):
         return False
 
     """
+    Удалить номенклатуру из состава рецепта
+    """
+    def remove_nomenclature(self, nomenclature: nomenclature_model) -> int:
+        if not isinstance(nomenclature, nomenclature_model):
+            raise arguments_exception(field="nomenclature", message="Некорректная номенклатура")
+
+        before_count = len(self.__rows)
+        self.__rows = [
+            row
+            for row in self.__rows
+            if row.nomenclature is None or row.nomenclature.id != nomenclature.id
+        ]
+        return before_count - len(self.__rows)
+
+    """
     Суммарный вес брутто (включая рекурсивный вес полуфабрикатов)
     """
     @property

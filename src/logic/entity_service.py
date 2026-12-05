@@ -12,6 +12,7 @@ from src.logic.observer import observer
 from src.logic.storage_manager import storage_manager
 from src.logic.storage_reposity import storage_repository
 from src.models.log_model import log_model
+from src.models.nomenclature_model import nomenclature_model
 
 
 class entity_service:
@@ -210,6 +211,11 @@ class entity_service:
                 f"Сущность '{entity_type}' с ID '{entity_id}' не найдена"
             )
 
+        if isinstance(entity, nomenclature_model):
+            self.__ensure_nomenclature_not_blocked(entity, entity_type, entity_id)
+            observer.create(event_type.delete_nomenclature(), entity)
+            self.__dependency_repository.rebuild(self.__storage)
+
         if not self.__dependency_repository.can_delete(entity):
             raise PermissionError(
                 f"Нельзя удалить сущность '{entity_type}' "
@@ -236,6 +242,29 @@ class entity_service:
             "entity_type": entity_type,
             "id": entity_id,
         }
+
+    """
+    Проверить, не блокируется ли удаление номенклатуры транзакциями или целевыми блюдами рецептов
+    """
+    def __ensure_nomenclature_not_blocked(
+        self,
+        entity: nomenclature_model,
+        entity_type: str,
+        entity_id: str,
+    ) -> None:
+        in_transactions = any(
+            tx.nomenclature is not None and tx.nomenclature.id == entity.id
+            for tx in self.__storage.transactions
+        )
+        as_dish = any(
+            recipe.dish is not None and recipe.dish.id == entity.id
+            for recipe in self.__storage.recipes
+        )
+        if in_transactions or as_dish:
+            raise PermissionError(
+                f"Нельзя удалить сущность '{entity_type}' "
+                f"с ID '{entity_id}', потому что она используется"
+            )
 
     def __normalize_patch_references(
         self,
