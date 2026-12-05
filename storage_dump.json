@@ -1,22 +1,22 @@
 {
   "range_model": [
     {
-      "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-      "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+      "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+      "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
       "name": "грамм",
       "type": "range_model",
       "conversion_factor": 1.0,
       "base_range": null
     },
     {
-      "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-      "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+      "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+      "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
       "name": "кг",
       "type": "range_model",
       "conversion_factor": 1000.0,
       "base_range": {
-        "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-        "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+        "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+        "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
         "name": "грамм",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -24,22 +24,22 @@
       }
     },
     {
-      "id": "3375c151-8754-409a-aee9-0a92f634876c",
-      "unique_code": "3375c151-8754-409a-aee9-0a92f634876c",
+      "id": "a326bbd1-0445-41e3-9358-171c6a4926fe",
+      "unique_code": "a326bbd1-0445-41e3-9358-171c6a4926fe",
       "name": "миллилитр",
       "type": "range_model",
       "conversion_factor": 1.0,
       "base_range": null
     },
     {
-      "id": "450d954c-e1bd-4e0d-b638-1f4e8c50f36b",
-      "unique_code": "450d954c-e1bd-4e0d-b638-1f4e8c50f36b",
+      "id": "868d5c2a-2330-4157-aa78-f5778506cf8e",
+      "unique_code": "868d5c2a-2330-4157-aa78-f5778506cf8e",
       "name": "литр",
       "type": "range_model",
       "conversion_factor": 1000.0,
       "base_range": {
-        "id": "3375c151-8754-409a-aee9-0a92f634876c",
-        "unique_code": "3375c151-8754-409a-aee9-0a92f634876c",
+        "id": "a326bbd1-0445-41e3-9358-171c6a4926fe",
+        "unique_code": "a326bbd1-0445-41e3-9358-171c6a4926fe",
         "name": "миллилитр",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -47,8 +47,8 @@
       }
     },
     {
-      "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-      "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+      "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+      "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
       "name": "штука",
       "type": "range_model",
       "conversion_factor": 1.0,
@@ -57,72 +57,72 @@
   ],
   "nomenclature_group_model": [
     {
-      "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-      "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+      "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+      "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
       "name": "Сырье",
       "type": "nomenclature_group_model"
     },
     {
-      "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-      "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+      "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+      "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
       "name": "Ингредиенты",
       "type": "nomenclature_group_model"
     },
     {
-      "id": "40899e63-80a0-491d-b185-ad201689752d",
-      "unique_code": "40899e63-80a0-491d-b185-ad201689752d",
+      "id": "d4d5f296-5089-4b8c-accd-25e1c8462518",
+      "unique_code": "d4d5f296-5089-4b8c-accd-25e1c8462518",
       "name": "Полуфабрикаты",
       "type": "nomenclature_group_model"
     },
     {
-      "id": "5b06dcb6-83e4-42ce-8a16-678d897a2cce",
-      "unique_code": "5b06dcb6-83e4-42ce-8a16-678d897a2cce",
+      "id": "34550b3b-84c9-4fcf-8750-b20867c29a0a",
+      "unique_code": "34550b3b-84c9-4fcf-8750-b20867c29a0a",
       "name": "Готовая продукция",
       "type": "nomenclature_group_model"
     },
     {
-      "id": "4513458e-bf9a-4401-9063-74b1966efff6",
-      "unique_code": "4513458e-bf9a-4401-9063-74b1966efff6",
+      "id": "3722b1bb-8040-4638-92bb-f5f7ffd43374",
+      "unique_code": "3722b1bb-8040-4638-92bb-f5f7ffd43374",
       "name": "Упаковка",
       "type": "nomenclature_group_model"
     }
   ],
   "storage_model": [
     {
-      "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-      "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+      "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+      "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
       "name": "Основной склад",
       "type": "storage_model"
     },
     {
-      "id": "a0b44b08-85e4-4760-bc37-3930550029bf",
-      "unique_code": "a0b44b08-85e4-4760-bc37-3930550029bf",
+      "id": "dba11300-c9e8-436d-838b-cd8e7381441a",
+      "unique_code": "dba11300-c9e8-436d-838b-cd8e7381441a",
       "name": "Холодильник",
       "type": "storage_model"
     }
   ],
   "nomenclature_model": [
     {
-      "id": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
-      "unique_code": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
+      "id": "154b2604-6e1c-4554-bca2-46b0fbd73221",
+      "unique_code": "154b2604-6e1c-4554-bca2-46b0fbd73221",
       "name": "Мука",
       "type": "nomenclature_model",
       "full_name": "Мука пшеничная высший сорт ГОСТ",
       "group": {
-        "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-        "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+        "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+        "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
         "name": "Сырье",
         "type": "nomenclature_group_model"
       },
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -130,8 +130,8 @@
         }
       },
       "base_range": {
-        "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-        "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+        "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+        "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
         "name": "грамм",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -139,26 +139,26 @@
       }
     },
     {
-      "id": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
-      "unique_code": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
+      "id": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
+      "unique_code": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
       "name": "Сахар",
       "type": "nomenclature_model",
       "full_name": "Сахар белый свекловичный ГОСТ",
       "group": {
-        "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-        "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+        "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+        "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
         "name": "Сырье",
         "type": "nomenclature_group_model"
       },
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -166,8 +166,8 @@
         }
       },
       "base_range": {
-        "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-        "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+        "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+        "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
         "name": "грамм",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -175,26 +175,26 @@
       }
     },
     {
-      "id": "de886537-1b44-48d1-90e4-246e8ec2c35e",
-      "unique_code": "de886537-1b44-48d1-90e4-246e8ec2c35e",
+      "id": "16b4b629-df3f-4a40-aaea-3146db1b5d0a",
+      "unique_code": "16b4b629-df3f-4a40-aaea-3146db1b5d0a",
       "name": "Масло",
       "type": "nomenclature_model",
       "full_name": "Масло сливочное 82.5% ГОСТ",
       "group": {
-        "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-        "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+        "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+        "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
         "name": "Ингредиенты",
         "type": "nomenclature_group_model"
       },
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -202,8 +202,8 @@
         }
       },
       "base_range": {
-        "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-        "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+        "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+        "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
         "name": "грамм",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -211,28 +211,28 @@
       }
     },
     {
-      "id": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
-      "unique_code": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
+      "id": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
+      "unique_code": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
       "name": "Яйцо",
       "type": "nomenclature_model",
       "full_name": "Яйцо куриное столовое С0",
       "group": {
-        "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-        "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+        "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+        "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
         "name": "Ингредиенты",
         "type": "nomenclature_group_model"
       },
       "range": {
-        "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-        "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+        "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+        "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
         "name": "штука",
         "type": "range_model",
         "conversion_factor": 1.0,
         "base_range": null
       },
       "base_range": {
-        "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-        "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+        "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+        "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
         "name": "штука",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -240,26 +240,26 @@
       }
     },
     {
-      "id": "89227ec1-e6c8-4bc7-b88a-389e5650d5da",
-      "unique_code": "89227ec1-e6c8-4bc7-b88a-389e5650d5da",
+      "id": "0c202c00-77a9-47ae-b023-8617ba67c657",
+      "unique_code": "0c202c00-77a9-47ae-b023-8617ba67c657",
       "name": "Песочное тесто",
       "type": "nomenclature_model",
       "full_name": "Тесто песочное охлажденное полуфабрикат",
       "group": {
-        "id": "40899e63-80a0-491d-b185-ad201689752d",
-        "unique_code": "40899e63-80a0-491d-b185-ad201689752d",
+        "id": "d4d5f296-5089-4b8c-accd-25e1c8462518",
+        "unique_code": "d4d5f296-5089-4b8c-accd-25e1c8462518",
         "name": "Полуфабрикаты",
         "type": "nomenclature_group_model"
       },
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -267,8 +267,8 @@
         }
       },
       "base_range": {
-        "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-        "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+        "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+        "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
         "name": "грамм",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -276,28 +276,28 @@
       }
     },
     {
-      "id": "020c454d-4efa-4d7d-9bf3-4f5cc4a4dbbd",
-      "unique_code": "020c454d-4efa-4d7d-9bf3-4f5cc4a4dbbd",
+      "id": "48000826-a8dc-47ad-ac95-f23664ed4c5f",
+      "unique_code": "48000826-a8dc-47ad-ac95-f23664ed4c5f",
       "name": "Печенье Ромашка",
       "type": "nomenclature_model",
       "full_name": "Песочное печенье «Ромашка» ГОСТ",
       "group": {
-        "id": "5b06dcb6-83e4-42ce-8a16-678d897a2cce",
-        "unique_code": "5b06dcb6-83e4-42ce-8a16-678d897a2cce",
+        "id": "34550b3b-84c9-4fcf-8750-b20867c29a0a",
+        "unique_code": "34550b3b-84c9-4fcf-8750-b20867c29a0a",
         "name": "Готовая продукция",
         "type": "nomenclature_group_model"
       },
       "range": {
-        "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-        "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+        "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+        "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
         "name": "штука",
         "type": "range_model",
         "conversion_factor": 1.0,
         "base_range": null
       },
       "base_range": {
-        "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-        "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+        "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+        "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
         "name": "штука",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -305,28 +305,28 @@
       }
     },
     {
-      "id": "954ee095-beed-460e-8200-f87ef773d828",
-      "unique_code": "954ee095-beed-460e-8200-f87ef773d828",
+      "id": "f7c2f228-8309-46d1-890e-f1edea7fccf5",
+      "unique_code": "f7c2f228-8309-46d1-890e-f1edea7fccf5",
       "name": "Коробка",
       "type": "nomenclature_model",
       "full_name": "Коробка картонная крафтовая для печенья",
       "group": {
-        "id": "4513458e-bf9a-4401-9063-74b1966efff6",
-        "unique_code": "4513458e-bf9a-4401-9063-74b1966efff6",
+        "id": "3722b1bb-8040-4638-92bb-f5f7ffd43374",
+        "unique_code": "3722b1bb-8040-4638-92bb-f5f7ffd43374",
         "name": "Упаковка",
         "type": "nomenclature_group_model"
       },
       "range": {
-        "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-        "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+        "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+        "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
         "name": "штука",
         "type": "range_model",
         "conversion_factor": 1.0,
         "base_range": null
       },
       "base_range": {
-        "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-        "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+        "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+        "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
         "name": "штука",
         "type": "range_model",
         "conversion_factor": 1.0,
@@ -336,8 +336,8 @@
   ],
   "recipe_model": [
     {
-      "id": "924b81cc-8ded-48b8-add0-1bf084d002f0",
-      "unique_code": "924b81cc-8ded-48b8-add0-1bf084d002f0",
+      "id": "1798341c-bf5d-4882-8f52-fda031b5fd0d",
+      "unique_code": "1798341c-bf5d-4882-8f52-fda031b5fd0d",
       "name": "Рецепт: Песочное тесто",
       "type": "recipe_model",
       "cooking_time": 15,
@@ -345,26 +345,26 @@
       "brutto": 560.0,
       "netto": 550.0,
       "dish": {
-        "id": "89227ec1-e6c8-4bc7-b88a-389e5650d5da",
-        "unique_code": "89227ec1-e6c8-4bc7-b88a-389e5650d5da",
+        "id": "0c202c00-77a9-47ae-b023-8617ba67c657",
+        "unique_code": "0c202c00-77a9-47ae-b023-8617ba67c657",
         "name": "Песочное тесто",
         "type": "nomenclature_model",
         "full_name": "Тесто песочное охлажденное полуфабрикат",
         "group": {
-          "id": "40899e63-80a0-491d-b185-ad201689752d",
-          "unique_code": "40899e63-80a0-491d-b185-ad201689752d",
+          "id": "d4d5f296-5089-4b8c-accd-25e1c8462518",
+          "unique_code": "d4d5f296-5089-4b8c-accd-25e1c8462518",
           "name": "Полуфабрикаты",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-          "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+          "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+          "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
           "name": "кг",
           "type": "range_model",
           "conversion_factor": 1000.0,
           "base_range": {
-            "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-            "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+            "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+            "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
             "name": "грамм",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -372,8 +372,8 @@
           }
         },
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -382,33 +382,33 @@
       },
       "rows": [
         {
-          "id": "8357a402-6306-4c94-9026-f37967375c0e",
-          "unique_code": "8357a402-6306-4c94-9026-f37967375c0e",
+          "id": "bd46e26d-8f0e-462a-9c30-c8c826098484",
+          "unique_code": "bd46e26d-8f0e-462a-9c30-c8c826098484",
           "name": "Мука",
           "type": "recipe_row_model",
           "brutto": 250.0,
           "netto": 250.0,
           "nomenclature": {
-            "id": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
-            "unique_code": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
+            "id": "154b2604-6e1c-4554-bca2-46b0fbd73221",
+            "unique_code": "154b2604-6e1c-4554-bca2-46b0fbd73221",
             "name": "Мука",
             "type": "nomenclature_model",
             "full_name": "Мука пшеничная высший сорт ГОСТ",
             "group": {
-              "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-              "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+              "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+              "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
               "name": "Сырье",
               "type": "nomenclature_group_model"
             },
             "range": {
-              "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-              "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+              "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+              "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
               "name": "кг",
               "type": "range_model",
               "conversion_factor": 1000.0,
               "base_range": {
-                "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                 "name": "грамм",
                 "type": "range_model",
                 "conversion_factor": 1.0,
@@ -416,8 +416,8 @@
               }
             },
             "base_range": {
-              "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-              "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+              "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+              "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
               "name": "грамм",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -425,14 +425,14 @@
             }
           },
           "range": {
-            "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-            "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+            "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+            "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
             "name": "кг",
             "type": "range_model",
             "conversion_factor": 1000.0,
             "base_range": {
-              "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-              "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+              "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+              "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
               "name": "грамм",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -441,33 +441,33 @@
           }
         },
         {
-          "id": "5b9db0bd-214d-493e-a356-e5b8c492c8f0",
-          "unique_code": "5b9db0bd-214d-493e-a356-e5b8c492c8f0",
+          "id": "e36eef58-fbb7-4c8d-bd2b-8aa1ea259b91",
+          "unique_code": "e36eef58-fbb7-4c8d-bd2b-8aa1ea259b91",
           "name": "Масло",
           "type": "recipe_row_model",
           "brutto": 150.0,
           "netto": 150.0,
           "nomenclature": {
-            "id": "de886537-1b44-48d1-90e4-246e8ec2c35e",
-            "unique_code": "de886537-1b44-48d1-90e4-246e8ec2c35e",
+            "id": "16b4b629-df3f-4a40-aaea-3146db1b5d0a",
+            "unique_code": "16b4b629-df3f-4a40-aaea-3146db1b5d0a",
             "name": "Масло",
             "type": "nomenclature_model",
             "full_name": "Масло сливочное 82.5% ГОСТ",
             "group": {
-              "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-              "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+              "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+              "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
               "name": "Ингредиенты",
               "type": "nomenclature_group_model"
             },
             "range": {
-              "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-              "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+              "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+              "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
               "name": "кг",
               "type": "range_model",
               "conversion_factor": 1000.0,
               "base_range": {
-                "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                 "name": "грамм",
                 "type": "range_model",
                 "conversion_factor": 1.0,
@@ -475,8 +475,8 @@
               }
             },
             "base_range": {
-              "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-              "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+              "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+              "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
               "name": "грамм",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -484,14 +484,14 @@
             }
           },
           "range": {
-            "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-            "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+            "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+            "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
             "name": "кг",
             "type": "range_model",
             "conversion_factor": 1000.0,
             "base_range": {
-              "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-              "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+              "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+              "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
               "name": "грамм",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -500,33 +500,33 @@
           }
         },
         {
-          "id": "5e7c97f7-bf23-427e-8a90-f32da3963bf0",
-          "unique_code": "5e7c97f7-bf23-427e-8a90-f32da3963bf0",
+          "id": "5a459d1d-7bc1-46fd-ba01-e48a72be47b6",
+          "unique_code": "5a459d1d-7bc1-46fd-ba01-e48a72be47b6",
           "name": "Сахар",
           "type": "recipe_row_model",
           "brutto": 100.0,
           "netto": 100.0,
           "nomenclature": {
-            "id": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
-            "unique_code": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
+            "id": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
+            "unique_code": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
             "name": "Сахар",
             "type": "nomenclature_model",
             "full_name": "Сахар белый свекловичный ГОСТ",
             "group": {
-              "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-              "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+              "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+              "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
               "name": "Сырье",
               "type": "nomenclature_group_model"
             },
             "range": {
-              "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-              "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+              "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+              "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
               "name": "кг",
               "type": "range_model",
               "conversion_factor": 1000.0,
               "base_range": {
-                "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                 "name": "грамм",
                 "type": "range_model",
                 "conversion_factor": 1.0,
@@ -534,8 +534,8 @@
               }
             },
             "base_range": {
-              "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-              "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+              "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+              "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
               "name": "грамм",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -543,14 +543,14 @@
             }
           },
           "range": {
-            "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-            "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+            "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+            "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
             "name": "кг",
             "type": "range_model",
             "conversion_factor": 1000.0,
             "base_range": {
-              "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-              "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+              "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+              "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
               "name": "грамм",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -559,35 +559,35 @@
           }
         },
         {
-          "id": "37802dc6-246f-46a0-9ab0-0440d63b025e",
-          "unique_code": "37802dc6-246f-46a0-9ab0-0440d63b025e",
+          "id": "55de43e6-2874-49fb-92e1-9628ae4c876f",
+          "unique_code": "55de43e6-2874-49fb-92e1-9628ae4c876f",
           "name": "Яйцо",
           "type": "recipe_row_model",
           "brutto": 60.0,
           "netto": 50.0,
           "nomenclature": {
-            "id": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
-            "unique_code": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
+            "id": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
+            "unique_code": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
             "name": "Яйцо",
             "type": "nomenclature_model",
             "full_name": "Яйцо куриное столовое С0",
             "group": {
-              "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-              "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+              "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+              "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
               "name": "Ингредиенты",
               "type": "nomenclature_group_model"
             },
             "range": {
-              "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-              "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+              "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+              "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
               "name": "штука",
               "type": "range_model",
               "conversion_factor": 1.0,
               "base_range": null
             },
             "base_range": {
-              "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-              "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+              "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+              "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
               "name": "штука",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -595,8 +595,8 @@
             }
           },
           "range": {
-            "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-            "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+            "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+            "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
             "name": "штука",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -611,8 +611,8 @@
       ]
     },
     {
-      "id": "d7df6836-62f8-4f23-a066-29abc02b49da",
-      "unique_code": "d7df6836-62f8-4f23-a066-29abc02b49da",
+      "id": "adfd716a-8f92-49d5-a16a-1afb0cf93583",
+      "unique_code": "adfd716a-8f92-49d5-a16a-1afb0cf93583",
       "name": "Рецепт: Песочное печенье «Ромашка»",
       "type": "recipe_model",
       "cooking_time": 25,
@@ -620,28 +620,28 @@
       "brutto": 580.0,
       "netto": 550.0,
       "dish": {
-        "id": "020c454d-4efa-4d7d-9bf3-4f5cc4a4dbbd",
-        "unique_code": "020c454d-4efa-4d7d-9bf3-4f5cc4a4dbbd",
+        "id": "48000826-a8dc-47ad-ac95-f23664ed4c5f",
+        "unique_code": "48000826-a8dc-47ad-ac95-f23664ed4c5f",
         "name": "Печенье Ромашка",
         "type": "nomenclature_model",
         "full_name": "Песочное печенье «Ромашка» ГОСТ",
         "group": {
-          "id": "5b06dcb6-83e4-42ce-8a16-678d897a2cce",
-          "unique_code": "5b06dcb6-83e4-42ce-8a16-678d897a2cce",
+          "id": "34550b3b-84c9-4fcf-8750-b20867c29a0a",
+          "unique_code": "34550b3b-84c9-4fcf-8750-b20867c29a0a",
           "name": "Готовая продукция",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-          "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+          "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+          "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
           "name": "штука",
           "type": "range_model",
           "conversion_factor": 1.0,
           "base_range": null
         },
         "base_range": {
-          "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-          "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+          "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+          "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
           "name": "штука",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -650,33 +650,33 @@
       },
       "rows": [
         {
-          "id": "43362f55-eb00-4336-931d-c249ba0e4493",
-          "unique_code": "43362f55-eb00-4336-931d-c249ba0e4493",
+          "id": "391fcd43-e18e-4329-a388-6f748af68d83",
+          "unique_code": "391fcd43-e18e-4329-a388-6f748af68d83",
           "name": "Песочное тесто",
           "type": "recipe_row_model",
           "brutto": 560.0,
           "netto": 550.0,
           "nomenclature": {
-            "id": "89227ec1-e6c8-4bc7-b88a-389e5650d5da",
-            "unique_code": "89227ec1-e6c8-4bc7-b88a-389e5650d5da",
+            "id": "0c202c00-77a9-47ae-b023-8617ba67c657",
+            "unique_code": "0c202c00-77a9-47ae-b023-8617ba67c657",
             "name": "Песочное тесто",
             "type": "nomenclature_model",
             "full_name": "Тесто песочное охлажденное полуфабрикат",
             "group": {
-              "id": "40899e63-80a0-491d-b185-ad201689752d",
-              "unique_code": "40899e63-80a0-491d-b185-ad201689752d",
+              "id": "d4d5f296-5089-4b8c-accd-25e1c8462518",
+              "unique_code": "d4d5f296-5089-4b8c-accd-25e1c8462518",
               "name": "Полуфабрикаты",
               "type": "nomenclature_group_model"
             },
             "range": {
-              "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-              "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+              "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+              "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
               "name": "кг",
               "type": "range_model",
               "conversion_factor": 1000.0,
               "base_range": {
-                "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                 "name": "грамм",
                 "type": "range_model",
                 "conversion_factor": 1.0,
@@ -684,8 +684,8 @@
               }
             },
             "base_range": {
-              "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-              "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+              "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+              "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
               "name": "грамм",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -693,14 +693,14 @@
             }
           },
           "range": {
-            "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-            "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+            "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+            "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
             "name": "кг",
             "type": "range_model",
             "conversion_factor": 1000.0,
             "base_range": {
-              "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-              "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+              "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+              "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
               "name": "грамм",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -708,8 +708,8 @@
             }
           },
           "sub_recipe": {
-            "id": "924b81cc-8ded-48b8-add0-1bf084d002f0",
-            "unique_code": "924b81cc-8ded-48b8-add0-1bf084d002f0",
+            "id": "1798341c-bf5d-4882-8f52-fda031b5fd0d",
+            "unique_code": "1798341c-bf5d-4882-8f52-fda031b5fd0d",
             "name": "Рецепт: Песочное тесто",
             "type": "recipe_model",
             "cooking_time": 15,
@@ -717,26 +717,26 @@
             "brutto": 560.0,
             "netto": 550.0,
             "dish": {
-              "id": "89227ec1-e6c8-4bc7-b88a-389e5650d5da",
-              "unique_code": "89227ec1-e6c8-4bc7-b88a-389e5650d5da",
+              "id": "0c202c00-77a9-47ae-b023-8617ba67c657",
+              "unique_code": "0c202c00-77a9-47ae-b023-8617ba67c657",
               "name": "Песочное тесто",
               "type": "nomenclature_model",
               "full_name": "Тесто песочное охлажденное полуфабрикат",
               "group": {
-                "id": "40899e63-80a0-491d-b185-ad201689752d",
-                "unique_code": "40899e63-80a0-491d-b185-ad201689752d",
+                "id": "d4d5f296-5089-4b8c-accd-25e1c8462518",
+                "unique_code": "d4d5f296-5089-4b8c-accd-25e1c8462518",
                 "name": "Полуфабрикаты",
                 "type": "nomenclature_group_model"
               },
               "range": {
-                "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-                "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+                "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+                "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
                 "name": "кг",
                 "type": "range_model",
                 "conversion_factor": 1000.0,
                 "base_range": {
-                  "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                  "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                  "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                  "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                   "name": "грамм",
                   "type": "range_model",
                   "conversion_factor": 1.0,
@@ -744,8 +744,8 @@
                 }
               },
               "base_range": {
-                "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                 "name": "грамм",
                 "type": "range_model",
                 "conversion_factor": 1.0,
@@ -754,33 +754,33 @@
             },
             "rows": [
               {
-                "id": "8357a402-6306-4c94-9026-f37967375c0e",
-                "unique_code": "8357a402-6306-4c94-9026-f37967375c0e",
+                "id": "bd46e26d-8f0e-462a-9c30-c8c826098484",
+                "unique_code": "bd46e26d-8f0e-462a-9c30-c8c826098484",
                 "name": "Мука",
                 "type": "recipe_row_model",
                 "brutto": 250.0,
                 "netto": 250.0,
                 "nomenclature": {
-                  "id": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
-                  "unique_code": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
+                  "id": "154b2604-6e1c-4554-bca2-46b0fbd73221",
+                  "unique_code": "154b2604-6e1c-4554-bca2-46b0fbd73221",
                   "name": "Мука",
                   "type": "nomenclature_model",
                   "full_name": "Мука пшеничная высший сорт ГОСТ",
                   "group": {
-                    "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-                    "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+                    "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+                    "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
                     "name": "Сырье",
                     "type": "nomenclature_group_model"
                   },
                   "range": {
-                    "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-                    "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+                    "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+                    "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
                     "name": "кг",
                     "type": "range_model",
                     "conversion_factor": 1000.0,
                     "base_range": {
-                      "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                      "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                      "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                      "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                       "name": "грамм",
                       "type": "range_model",
                       "conversion_factor": 1.0,
@@ -788,8 +788,8 @@
                     }
                   },
                   "base_range": {
-                    "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                    "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                    "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                    "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                     "name": "грамм",
                     "type": "range_model",
                     "conversion_factor": 1.0,
@@ -797,14 +797,14 @@
                   }
                 },
                 "range": {
-                  "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-                  "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+                  "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+                  "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
                   "name": "кг",
                   "type": "range_model",
                   "conversion_factor": 1000.0,
                   "base_range": {
-                    "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                    "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                    "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                    "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                     "name": "грамм",
                     "type": "range_model",
                     "conversion_factor": 1.0,
@@ -813,33 +813,33 @@
                 }
               },
               {
-                "id": "5b9db0bd-214d-493e-a356-e5b8c492c8f0",
-                "unique_code": "5b9db0bd-214d-493e-a356-e5b8c492c8f0",
+                "id": "e36eef58-fbb7-4c8d-bd2b-8aa1ea259b91",
+                "unique_code": "e36eef58-fbb7-4c8d-bd2b-8aa1ea259b91",
                 "name": "Масло",
                 "type": "recipe_row_model",
                 "brutto": 150.0,
                 "netto": 150.0,
                 "nomenclature": {
-                  "id": "de886537-1b44-48d1-90e4-246e8ec2c35e",
-                  "unique_code": "de886537-1b44-48d1-90e4-246e8ec2c35e",
+                  "id": "16b4b629-df3f-4a40-aaea-3146db1b5d0a",
+                  "unique_code": "16b4b629-df3f-4a40-aaea-3146db1b5d0a",
                   "name": "Масло",
                   "type": "nomenclature_model",
                   "full_name": "Масло сливочное 82.5% ГОСТ",
                   "group": {
-                    "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-                    "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+                    "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+                    "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
                     "name": "Ингредиенты",
                     "type": "nomenclature_group_model"
                   },
                   "range": {
-                    "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-                    "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+                    "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+                    "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
                     "name": "кг",
                     "type": "range_model",
                     "conversion_factor": 1000.0,
                     "base_range": {
-                      "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                      "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                      "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                      "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                       "name": "грамм",
                       "type": "range_model",
                       "conversion_factor": 1.0,
@@ -847,8 +847,8 @@
                     }
                   },
                   "base_range": {
-                    "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                    "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                    "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                    "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                     "name": "грамм",
                     "type": "range_model",
                     "conversion_factor": 1.0,
@@ -856,14 +856,14 @@
                   }
                 },
                 "range": {
-                  "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-                  "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+                  "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+                  "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
                   "name": "кг",
                   "type": "range_model",
                   "conversion_factor": 1000.0,
                   "base_range": {
-                    "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                    "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                    "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                    "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                     "name": "грамм",
                     "type": "range_model",
                     "conversion_factor": 1.0,
@@ -872,33 +872,33 @@
                 }
               },
               {
-                "id": "5e7c97f7-bf23-427e-8a90-f32da3963bf0",
-                "unique_code": "5e7c97f7-bf23-427e-8a90-f32da3963bf0",
+                "id": "5a459d1d-7bc1-46fd-ba01-e48a72be47b6",
+                "unique_code": "5a459d1d-7bc1-46fd-ba01-e48a72be47b6",
                 "name": "Сахар",
                 "type": "recipe_row_model",
                 "brutto": 100.0,
                 "netto": 100.0,
                 "nomenclature": {
-                  "id": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
-                  "unique_code": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
+                  "id": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
+                  "unique_code": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
                   "name": "Сахар",
                   "type": "nomenclature_model",
                   "full_name": "Сахар белый свекловичный ГОСТ",
                   "group": {
-                    "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-                    "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+                    "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+                    "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
                     "name": "Сырье",
                     "type": "nomenclature_group_model"
                   },
                   "range": {
-                    "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-                    "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+                    "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+                    "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
                     "name": "кг",
                     "type": "range_model",
                     "conversion_factor": 1000.0,
                     "base_range": {
-                      "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                      "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                      "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                      "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                       "name": "грамм",
                       "type": "range_model",
                       "conversion_factor": 1.0,
@@ -906,8 +906,8 @@
                     }
                   },
                   "base_range": {
-                    "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                    "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                    "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                    "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                     "name": "грамм",
                     "type": "range_model",
                     "conversion_factor": 1.0,
@@ -915,14 +915,14 @@
                   }
                 },
                 "range": {
-                  "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-                  "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+                  "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+                  "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
                   "name": "кг",
                   "type": "range_model",
                   "conversion_factor": 1000.0,
                   "base_range": {
-                    "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-                    "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+                    "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+                    "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
                     "name": "грамм",
                     "type": "range_model",
                     "conversion_factor": 1.0,
@@ -931,35 +931,35 @@
                 }
               },
               {
-                "id": "37802dc6-246f-46a0-9ab0-0440d63b025e",
-                "unique_code": "37802dc6-246f-46a0-9ab0-0440d63b025e",
+                "id": "55de43e6-2874-49fb-92e1-9628ae4c876f",
+                "unique_code": "55de43e6-2874-49fb-92e1-9628ae4c876f",
                 "name": "Яйцо",
                 "type": "recipe_row_model",
                 "brutto": 60.0,
                 "netto": 50.0,
                 "nomenclature": {
-                  "id": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
-                  "unique_code": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
+                  "id": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
+                  "unique_code": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
                   "name": "Яйцо",
                   "type": "nomenclature_model",
                   "full_name": "Яйцо куриное столовое С0",
                   "group": {
-                    "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-                    "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+                    "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+                    "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
                     "name": "Ингредиенты",
                     "type": "nomenclature_group_model"
                   },
                   "range": {
-                    "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-                    "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+                    "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+                    "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
                     "name": "штука",
                     "type": "range_model",
                     "conversion_factor": 1.0,
                     "base_range": null
                   },
                   "base_range": {
-                    "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-                    "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+                    "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+                    "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
                     "name": "штука",
                     "type": "range_model",
                     "conversion_factor": 1.0,
@@ -967,8 +967,8 @@
                   }
                 },
                 "range": {
-                  "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-                  "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+                  "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+                  "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
                   "name": "штука",
                   "type": "range_model",
                   "conversion_factor": 1.0,
@@ -984,35 +984,35 @@
           }
         },
         {
-          "id": "b7ed5c64-c4cc-4dde-80de-666368d2a522",
-          "unique_code": "b7ed5c64-c4cc-4dde-80de-666368d2a522",
+          "id": "ed2aa236-2b2d-4a41-81d3-a4266f377bb8",
+          "unique_code": "ed2aa236-2b2d-4a41-81d3-a4266f377bb8",
           "name": "Коробка",
           "type": "recipe_row_model",
           "brutto": 20.0,
           "netto": 0.0,
           "nomenclature": {
-            "id": "954ee095-beed-460e-8200-f87ef773d828",
-            "unique_code": "954ee095-beed-460e-8200-f87ef773d828",
+            "id": "f7c2f228-8309-46d1-890e-f1edea7fccf5",
+            "unique_code": "f7c2f228-8309-46d1-890e-f1edea7fccf5",
             "name": "Коробка",
             "type": "nomenclature_model",
             "full_name": "Коробка картонная крафтовая для печенья",
             "group": {
-              "id": "4513458e-bf9a-4401-9063-74b1966efff6",
-              "unique_code": "4513458e-bf9a-4401-9063-74b1966efff6",
+              "id": "3722b1bb-8040-4638-92bb-f5f7ffd43374",
+              "unique_code": "3722b1bb-8040-4638-92bb-f5f7ffd43374",
               "name": "Упаковка",
               "type": "nomenclature_group_model"
             },
             "range": {
-              "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-              "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+              "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+              "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
               "name": "штука",
               "type": "range_model",
               "conversion_factor": 1.0,
               "base_range": null
             },
             "base_range": {
-              "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-              "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+              "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+              "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
               "name": "штука",
               "type": "range_model",
               "conversion_factor": 1.0,
@@ -1020,8 +1020,8 @@
             }
           },
           "range": {
-            "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-            "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+            "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+            "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
             "name": "штука",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -1039,21 +1039,21 @@
   ],
   "transaction_model": [
     {
-      "id": "bfb779e1-02e2-4a03-8655-56f7d8ba6804",
-      "unique_code": "bfb779e1-02e2-4a03-8655-56f7d8ba6804",
+      "id": "4cbac369-b617-4873-8f48-81bac1f9e606",
+      "unique_code": "4cbac369-b617-4873-8f48-81bac1f9e606",
       "name": "Поступление муки",
       "type": "transaction_model",
       "value": 100.0,
       "period": "2026-10-15T10:00:00",
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1061,32 +1061,32 @@
         }
       },
       "storage": {
-        "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-        "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+        "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+        "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
         "name": "Основной склад",
         "type": "storage_model"
       },
       "nomenclature": {
-        "id": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
-        "unique_code": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
+        "id": "154b2604-6e1c-4554-bca2-46b0fbd73221",
+        "unique_code": "154b2604-6e1c-4554-bca2-46b0fbd73221",
         "name": "Мука",
         "type": "nomenclature_model",
         "full_name": "Мука пшеничная высший сорт ГОСТ",
         "group": {
-          "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-          "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+          "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+          "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
           "name": "Сырье",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-          "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+          "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+          "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
           "name": "кг",
           "type": "range_model",
           "conversion_factor": 1000.0,
           "base_range": {
-            "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-            "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+            "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+            "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
             "name": "грамм",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -1094,8 +1094,8 @@
           }
         },
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1104,21 +1104,21 @@
       }
     },
     {
-      "id": "a642ec41-47e6-4477-83ef-77add929d8c8",
-      "unique_code": "a642ec41-47e6-4477-83ef-77add929d8c8",
+      "id": "f3a0991f-2138-45a6-90be-27db7c059d0c",
+      "unique_code": "f3a0991f-2138-45a6-90be-27db7c059d0c",
       "name": "Списание муки",
       "type": "transaction_model",
       "value": -20.0,
       "period": "2026-11-10T12:00:00",
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1126,32 +1126,32 @@
         }
       },
       "storage": {
-        "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-        "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+        "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+        "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
         "name": "Основной склад",
         "type": "storage_model"
       },
       "nomenclature": {
-        "id": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
-        "unique_code": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
+        "id": "154b2604-6e1c-4554-bca2-46b0fbd73221",
+        "unique_code": "154b2604-6e1c-4554-bca2-46b0fbd73221",
         "name": "Мука",
         "type": "nomenclature_model",
         "full_name": "Мука пшеничная высший сорт ГОСТ",
         "group": {
-          "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-          "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+          "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+          "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
           "name": "Сырье",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-          "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+          "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+          "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
           "name": "кг",
           "type": "range_model",
           "conversion_factor": 1000.0,
           "base_range": {
-            "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-            "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+            "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+            "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
             "name": "грамм",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -1159,8 +1159,8 @@
           }
         },
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1169,21 +1169,21 @@
       }
     },
     {
-      "id": "5aaeb5e6-8b5b-47bb-9710-0acd254edea3",
-      "unique_code": "5aaeb5e6-8b5b-47bb-9710-0acd254edea3",
+      "id": "d4887a4c-c94e-40fc-aa18-b1bccf7810ae",
+      "unique_code": "d4887a4c-c94e-40fc-aa18-b1bccf7810ae",
       "name": "Списание муки",
       "type": "transaction_model",
       "value": -5.0,
       "period": "2026-11-15T14:00:00",
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1191,32 +1191,32 @@
         }
       },
       "storage": {
-        "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-        "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+        "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+        "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
         "name": "Основной склад",
         "type": "storage_model"
       },
       "nomenclature": {
-        "id": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
-        "unique_code": "e06f7f44-f7a8-4c6b-aff4-1db10ae8e4ec",
+        "id": "154b2604-6e1c-4554-bca2-46b0fbd73221",
+        "unique_code": "154b2604-6e1c-4554-bca2-46b0fbd73221",
         "name": "Мука",
         "type": "nomenclature_model",
         "full_name": "Мука пшеничная высший сорт ГОСТ",
         "group": {
-          "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-          "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+          "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+          "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
           "name": "Сырье",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-          "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+          "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+          "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
           "name": "кг",
           "type": "range_model",
           "conversion_factor": 1000.0,
           "base_range": {
-            "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-            "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+            "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+            "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
             "name": "грамм",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -1224,8 +1224,8 @@
           }
         },
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1234,21 +1234,21 @@
       }
     },
     {
-      "id": "81522bf7-323d-4878-903d-8e9db3aeccd8",
-      "unique_code": "81522bf7-323d-4878-903d-8e9db3aeccd8",
+      "id": "fc72d355-88c4-43d8-822f-562e440c7a93",
+      "unique_code": "fc72d355-88c4-43d8-822f-562e440c7a93",
       "name": "Поступление сахара",
       "type": "transaction_model",
       "value": 50.0,
       "period": "2026-10-20T09:00:00",
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1256,32 +1256,32 @@
         }
       },
       "storage": {
-        "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-        "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+        "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+        "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
         "name": "Основной склад",
         "type": "storage_model"
       },
       "nomenclature": {
-        "id": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
-        "unique_code": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
+        "id": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
+        "unique_code": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
         "name": "Сахар",
         "type": "nomenclature_model",
         "full_name": "Сахар белый свекловичный ГОСТ",
         "group": {
-          "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-          "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+          "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+          "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
           "name": "Сырье",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-          "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+          "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+          "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
           "name": "кг",
           "type": "range_model",
           "conversion_factor": 1000.0,
           "base_range": {
-            "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-            "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+            "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+            "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
             "name": "грамм",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -1289,8 +1289,8 @@
           }
         },
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1299,21 +1299,21 @@
       }
     },
     {
-      "id": "0c3c90a6-9238-432d-a83c-12ce8eddc3f6",
-      "unique_code": "0c3c90a6-9238-432d-a83c-12ce8eddc3f6",
+      "id": "82e18f83-d6a1-4915-847e-463970fd96d4",
+      "unique_code": "82e18f83-d6a1-4915-847e-463970fd96d4",
       "name": "Списание сахара",
       "type": "transaction_model",
       "value": -10.0,
       "period": "2026-11-12T11:00:00",
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1321,32 +1321,32 @@
         }
       },
       "storage": {
-        "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-        "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+        "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+        "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
         "name": "Основной склад",
         "type": "storage_model"
       },
       "nomenclature": {
-        "id": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
-        "unique_code": "4e3c1e76-f64a-4a86-87ae-acb3aec956e7",
+        "id": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
+        "unique_code": "d89d0b8f-a67a-4fe2-bd82-acb2ff903945",
         "name": "Сахар",
         "type": "nomenclature_model",
         "full_name": "Сахар белый свекловичный ГОСТ",
         "group": {
-          "id": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
-          "unique_code": "aaf86969-2fbc-4d39-a6bc-c7ab986717ea",
+          "id": "317f2140-fac4-475a-a6bc-cd943dfc6875",
+          "unique_code": "317f2140-fac4-475a-a6bc-cd943dfc6875",
           "name": "Сырье",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-          "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+          "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+          "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
           "name": "кг",
           "type": "range_model",
           "conversion_factor": 1000.0,
           "base_range": {
-            "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-            "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+            "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+            "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
             "name": "грамм",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -1354,8 +1354,8 @@
           }
         },
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1364,21 +1364,21 @@
       }
     },
     {
-      "id": "366956b2-ac73-4dd4-b766-52b016dcd0a5",
-      "unique_code": "366956b2-ac73-4dd4-b766-52b016dcd0a5",
+      "id": "c13b11c2-3240-476a-8f38-e94edc9507e7",
+      "unique_code": "c13b11c2-3240-476a-8f38-e94edc9507e7",
       "name": "Поступление масла",
       "type": "transaction_model",
       "value": 30.0,
       "period": "2026-11-02T08:30:00",
       "range": {
-        "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-        "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+        "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+        "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
         "name": "кг",
         "type": "range_model",
         "conversion_factor": 1000.0,
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1386,32 +1386,32 @@
         }
       },
       "storage": {
-        "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-        "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+        "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+        "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
         "name": "Основной склад",
         "type": "storage_model"
       },
       "nomenclature": {
-        "id": "de886537-1b44-48d1-90e4-246e8ec2c35e",
-        "unique_code": "de886537-1b44-48d1-90e4-246e8ec2c35e",
+        "id": "16b4b629-df3f-4a40-aaea-3146db1b5d0a",
+        "unique_code": "16b4b629-df3f-4a40-aaea-3146db1b5d0a",
         "name": "Масло",
         "type": "nomenclature_model",
         "full_name": "Масло сливочное 82.5% ГОСТ",
         "group": {
-          "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-          "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+          "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+          "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
           "name": "Ингредиенты",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "ad8175d8-d8a6-4e62-978e-0535c3601546",
-          "unique_code": "ad8175d8-d8a6-4e62-978e-0535c3601546",
+          "id": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
+          "unique_code": "a8ddc6cb-f0ba-4a60-9ffc-322d17dc3547",
           "name": "кг",
           "type": "range_model",
           "conversion_factor": 1000.0,
           "base_range": {
-            "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-            "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+            "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+            "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
             "name": "грамм",
             "type": "range_model",
             "conversion_factor": 1.0,
@@ -1419,8 +1419,8 @@
           }
         },
         "base_range": {
-          "id": "fd351888-23da-43e8-b2e5-da4536db903b",
-          "unique_code": "fd351888-23da-43e8-b2e5-da4536db903b",
+          "id": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
+          "unique_code": "e6a87a0b-e6ad-40fe-8a9b-fa92b85e87fa",
           "name": "грамм",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1429,49 +1429,49 @@
       }
     },
     {
-      "id": "a533ec5d-a1e0-424f-b3f1-1e818a6ad930",
-      "unique_code": "a533ec5d-a1e0-424f-b3f1-1e818a6ad930",
+      "id": "c90361ec-e07b-41d3-a589-2d9c2bc3492d",
+      "unique_code": "c90361ec-e07b-41d3-a589-2d9c2bc3492d",
       "name": "Поступление яиц",
       "type": "transaction_model",
       "value": 200.0,
       "period": "2026-11-05T09:30:00",
       "range": {
-        "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-        "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+        "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+        "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
         "name": "штука",
         "type": "range_model",
         "conversion_factor": 1.0,
         "base_range": null
       },
       "storage": {
-        "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-        "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+        "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+        "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
         "name": "Основной склад",
         "type": "storage_model"
       },
       "nomenclature": {
-        "id": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
-        "unique_code": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
+        "id": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
+        "unique_code": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
         "name": "Яйцо",
         "type": "nomenclature_model",
         "full_name": "Яйцо куриное столовое С0",
         "group": {
-          "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-          "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+          "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+          "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
           "name": "Ингредиенты",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-          "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+          "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+          "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
           "name": "штука",
           "type": "range_model",
           "conversion_factor": 1.0,
           "base_range": null
         },
         "base_range": {
-          "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-          "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+          "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+          "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
           "name": "штука",
           "type": "range_model",
           "conversion_factor": 1.0,
@@ -1480,49 +1480,49 @@
       }
     },
     {
-      "id": "cfa02589-96b4-4497-8cc8-09c6d2bbc6dc",
-      "unique_code": "cfa02589-96b4-4497-8cc8-09c6d2bbc6dc",
+      "id": "c86d80a3-ad16-423c-8cf6-5e89eb1cd1e2",
+      "unique_code": "c86d80a3-ad16-423c-8cf6-5e89eb1cd1e2",
       "name": "Списание яиц",
       "type": "transaction_model",
       "value": -50.0,
       "period": "2026-11-18T16:00:00",
       "range": {
-        "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-        "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+        "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+        "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
         "name": "штука",
         "type": "range_model",
         "conversion_factor": 1.0,
         "base_range": null
       },
       "storage": {
-        "id": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
-        "unique_code": "c27f72e7-2091-4b6d-8b8e-0621f61f85b8",
+        "id": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
+        "unique_code": "1ec3a749-616e-4d37-b4d7-a991fc32a584",
         "name": "Основной склад",
         "type": "storage_model"
       },
       "nomenclature": {
-        "id": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
-        "unique_code": "70d14d8f-2dc6-45ed-ab38-ff2574a74a2e",
+        "id": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
+        "unique_code": "93f558d3-5662-458c-87d7-1e1b48bc7bd0",
         "name": "Яйцо",
         "type": "nomenclature_model",
         "full_name": "Яйцо куриное столовое С0",
         "group": {
-          "id": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
-          "unique_code": "e63630a4-97f0-48cb-bbf4-30e0e14301b6",
+          "id": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
+          "unique_code": "4d1a8d93-25fe-47df-b88e-2f7b0c18d1bb",
           "name": "Ингредиенты",
           "type": "nomenclature_group_model"
         },
         "range": {
-          "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-          "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+          "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+          "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
           "name": "штука",
           "type": "range_model",
           "conversion_factor": 1.0,
           "base_range": null
         },
         "base_range": {
-          "id": "b0a591fb-3f1f-426d-81e9-34835554bb97",
-          "unique_code": "b0a591fb-3f1f-426d-81e9-34835554bb97",
+          "id": "44c510bb-3974-4e65-a741-807b1a58e6c5",
+          "unique_code": "44c510bb-3974-4e65-a741-807b1a58e6c5",
           "name": "штука",
           "type": "range_model",
           "conversion_factor": 1.0,

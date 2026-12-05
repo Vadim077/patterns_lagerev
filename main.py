@@ -13,6 +13,7 @@ from src.logic.entity_service import entity_service
 from src.logic.log_observer import log_observer
 from src.logic.observer import observer
 from src.logic.prototype import prototype
+from src.logic.recipe_post_processor import recipe_post_processor
 from src.logic.report_factory import report_factory
 from src.logic.report_format_service import report_format_service
 from src.logic.settings_manager import settings_manager
@@ -46,6 +47,9 @@ except AttributeError:
 if "pytest" not in sys.modules:
     main_logger = log_observer()
     observer.add(main_logger)
+
+post_processor = recipe_post_processor(storage_mgr)
+observer.add(post_processor)
 
 
 @api.app.after_request
