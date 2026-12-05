@@ -1,12 +1,17 @@
 from typing import Any
 
+from src.core.event_type import event_type
+from src.core.log_subsystem import log_subsystem
+from src.dtos.log_type_enum import log_type_enum
 from src.logic.convert_factory import convert_factory
 from src.logic.deserializer import deserializer
 from src.logic.entity_dependency_checker import entity_dependency_checker
 from src.logic.entity_factory import entity_factory
 from src.logic.entity_repository import entity_repository
+from src.logic.observer import observer
 from src.logic.storage_manager import storage_manager
 from src.logic.storage_reposity import storage_repository
+from src.models.log_model import log_model
 
 
 class entity_service:
@@ -128,6 +133,16 @@ class entity_service:
 
         self.__dependency_repository.rebuild(self.__storage)
 
+        observer.create(
+            event_type.create_entity(),
+            log_model(
+                subsystem=log_subsystem.CRUD,
+                level=log_type_enum.INFO,
+                event=event_type.create_entity(),
+                message=f"Создана сущность '{entity_type}': {getattr(entity, 'name', '')} (id={entity.id})",
+            ),
+        )
+
         return self.__converter.convert(entity)
 
     """
@@ -172,6 +187,16 @@ class entity_service:
 
         self.__dependency_repository.rebuild(self.__storage)
 
+        observer.create(
+            event_type.update_entity(),
+            log_model(
+                subsystem=log_subsystem.CRUD,
+                level=log_type_enum.INFO,
+                event=event_type.update_entity(),
+                message=f"Обновлена сущность '{entity_type}': id={entity_id}",
+            ),
+        )
+
         return self.__converter.convert(candidate)
 
     """
@@ -195,6 +220,16 @@ class entity_service:
             raise ValueError("Сущность не была удалена")
 
         self.__dependency_repository.rebuild(self.__storage)
+
+        observer.create(
+            event_type.delete_entity(),
+            log_model(
+                subsystem=log_subsystem.CRUD,
+                level=log_type_enum.INFO,
+                event=event_type.delete_entity(),
+                message=f"Удалена сущность '{entity_type}': id={entity_id}",
+            ),
+        )
 
         return {
             "deleted": True,

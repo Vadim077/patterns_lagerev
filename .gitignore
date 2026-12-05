@@ -58,6 +58,7 @@ cover/
 
 # Django stuff:
 *.log
+!logs/app.log
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
@@ -202,3 +203,4 @@ htmlcov/
 
 # Локальные логи
 *.log
+!logs/app.log

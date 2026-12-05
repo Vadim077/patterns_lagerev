@@ -1,9 +1,14 @@
 from src.core.abstract_manager import abstract_manager
 from src.core.common import common
 from src.core.exception import arguments_exception
+from src.core.event_type import event_type
+from src.core.log_subsystem import log_subsystem
+from src.dtos.log_type_enum import log_type_enum
 from src.logic.convert_factory import convert_factory
 from src.logic.deserializer import deserializer
+from src.logic.observer import observer
 from src.logic.storage_reposity import storage_repository
+from src.models.log_model import log_model
 from src.models import (
     settings_model,
     range_model,
@@ -173,6 +178,16 @@ class storage_manager(abstract_manager):
     def __append_unique(self, target_list: list, item: object) -> bool:
         if item is not None and item not in target_list:
             target_list.append(item)
+            if not isinstance(item, transaction_model):
+                observer.create(
+                    event_type.create_entity(),
+                    log_model(
+                        subsystem=log_subsystem.CRUD,
+                        level=log_type_enum.INFO,
+                        event=event_type.create_entity(),
+                        message=f"Создана сущность '{type(item).__name__}': {getattr(item, 'name', '')} (id={getattr(item, 'id', '')})",
+                    ),
+                )
             return True
         return False
 
@@ -180,7 +195,18 @@ class storage_manager(abstract_manager):
     Добавить транзакцию (с гарантией уникальности)
     """
     def add_transaction(self, item: transaction_model) -> bool:
-        return self.__append_unique(self.__transactions, item)
+        res = self.__append_unique(self.__transactions, item)
+        if res:
+            observer.create(
+                event_type.warehouse_transaction(),
+                log_model(
+                    subsystem=log_subsystem.STORAGE,
+                    level=log_type_enum.INFO,
+                    event=event_type.warehouse_transaction(),
+                    message=f"Складская операция: {item.name} ({getattr(item, 'value', 0)})",
+                ),
+            )
+        return res
 
     """
     Добавить единицу измерения (с гарантией уникальности)
